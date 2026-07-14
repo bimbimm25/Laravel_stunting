@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo-stunting.png') }}" alt="Logo StuntPredict" {{ $attributes }}>
